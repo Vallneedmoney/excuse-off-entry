@@ -8,6 +8,6 @@ Entry for the [make.fun bounty](https://make.fun/bounty/u-karlina-ai-the-one-lin
 
 `main.py` (Python standard library only) writes the entry to `/output/entry.txt`:
 
-> I flipped the kill-switch flag because the dashboard looked 'too green', then muted the pager so the outage could finish in peace.
+> I set the cleanup cron to every minute instead of nightly, so it deleted the backups first and the data second — alphabetically.
 
 Run it twice — the output is byte-identical every time.

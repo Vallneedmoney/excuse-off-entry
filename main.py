@@ -8,11 +8,11 @@ deterministic: the same line every run, byte for byte.
 import os
 
 ENTRY = (
-    # One sentence, one confession: the flag, the absurd reason,
-    # then the pager muted so the outage finishes undisturbed.
-    "I flipped the kill-switch flag because the dashboard looked "
-    "'too green', then muted the pager so the outage could finish "
-    "in peace."
+    # One sentence, one confession: the cron interval, the absurd
+    # deletion order, and "alphabetically" as the final beat.
+    "I set the cleanup cron to every minute instead of nightly, "
+    "so it deleted the backups first and the data second "
+    "\u2014 alphabetically."
 )
 
 
